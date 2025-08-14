@@ -5,8 +5,8 @@
   "repository": "<Add your repository here>",
   "license": "UNLICENSED",
   "private": true,
-  "d@sap/cds": "^9"ependencies": {
-    ",
+    "dependencies": {
+    "@sap/cds": "^9",
     "express": "^4"
   },
   "engines": {

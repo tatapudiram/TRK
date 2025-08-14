@@ -1,1 +1,8 @@
-const cds = require('@sap/cds');
+const cds = require ('@sap/cds');
+
+module.exports = cds.service.impl(async function(srv) {
+    srv.on('printhelloworld', req => {
+        console.log(req.data.input) // print the request coming from the server
+        return '$(req.data.input) World'
+            })
+    });
